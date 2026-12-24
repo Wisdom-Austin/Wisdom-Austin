@@ -65,9 +65,6 @@ Website: https://ex-creation-services.pages.dev
 **3. Selected Client Projects**
 
 - NONNA: https://nonnna.org/
-- Team Passionate: https://ogeazubuike-teampassionate.netlify.app/
-- Unlock 2027: https://unlock2027-olajumokeseriki.netlify.app/
-- Great Igbo Legacy Challenge: https://thegreatigbolegacychallenge.netlify.app/
 
 ### 🎓 Education
 
