@@ -1,4 +1,4 @@
-# Hi, I'm Wisdom Austin 👋
+# Wisdom Austin 
 
 ### Full-Stack Web Developer | Frontend & Backend Development | Web Applications
 
