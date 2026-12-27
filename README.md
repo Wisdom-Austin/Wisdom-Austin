@@ -41,7 +41,7 @@ I also leverage AI-assisted development tools to accelerate implementation, unde
 
 An ongoing initiative focused on building modular AI-powered business infrastructure.
 
-Repository: https://github.com/Jemygrex/atlas-universal-platform
+Repository: https://github.com/Wisdom-Austin/atlas-universal-platform
 
 **2. EX-Creation Services**
 
@@ -72,6 +72,6 @@ Second Class Upper Honours | 2023
 
 Portfolio: https://ex-creation-services.pages.dev
 
-GitHub: https://github.com/Jemygrex
+GitHub: https://github.com/Wisdom-Austin
 
 Open to international remote opportunities, collaborations and meaningful software development projects.
