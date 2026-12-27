@@ -34,19 +34,6 @@ I also leverage AI-assisted development tools to accelerate implementation, unde
 - Neon
 - Firebase
 
-**Hosting & Deployment**
-- Vercel
-- Netlify
-- Cloudflare Pages
-- Hostinger
-- Namecheap
-- Bluehost
-- Render
-- GitHub
-
-**Development Tools**
-- ChatGPT
-- GitHub
 
 ### 🚀 Selected Projects
 
