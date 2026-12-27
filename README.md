@@ -6,7 +6,6 @@ I'm a Nigerian web developer passionate about building functional, responsive an
 
 My experience includes developing websites and web applications, implementing backend functionality, integrating databases, building administrative dashboards, deploying websites and troubleshooting hosting infrastructure.
 
-I also leverage AI-assisted development tools to accelerate implementation, understand complex code and solve technical problems.
 
 ### 🛠️ Technical Skills
 
